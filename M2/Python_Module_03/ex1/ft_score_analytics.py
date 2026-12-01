@@ -17,7 +17,8 @@ if __name__ == "__main__":
                 valid = False
         if valid is True:
             ac = len(sys.argv)
-            print(f"Total players: {lst}")
+            print(f"Scores processed: {lst}")
+            print(f"Total players: {ac - 1}")
             print(f"Total score: {sum(lst)}")
             print(f"Average score: {(sum(lst)) / (ac - 1)}")
             print(f"High score: {max(lst)}")
