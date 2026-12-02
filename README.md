@@ -56,7 +56,7 @@ El directorio está estructurado de manera modular, dividiendo los entregables p
       <td align="center">C</td>
     </tr>
     <tr>
-      <td align="center" valign="middle" rowspan="4"><kbd>M2</kbd></td>
+      <td align="center" valign="middle" rowspan="5"><kbd>M2</kbd></td>
       <td align="left"><a href="./M2/Python_Module_00"><strong>Python_Module_00</strong></a></td>
       <td align="center">🟢 Completado</td>
       <td align="left">Sintaxis básica, estructuras de control y tipos</td>
@@ -78,6 +78,12 @@ El directorio está estructurado de manera modular, dividiendo los entregables p
       <td align="left"><a href="./M2/Python_Module_03"><strong>Python_Module_03</strong></a></td>
       <td align="center">🔵 En curso</td>
       <td align="left">Manipulación de listas, tuplas, conjuntos y diccionarios, generadores (<code>yield</code>) y <em>comprehensions</td>
+      <td align="center">Python</td>
+    </tr>
+    <tr>
+      <td align="left"><a href="./M2/Python_Module_04"><strong>Python_Module_04</strong></a></td>
+      <td align="center">🔵 En curso</td>
+      <td align="left">Lectura y escritura de archivos (<code>open()</code>), gestión de flujos estándar (<code>stdin</code>, <code>stdout</code>, <code>stderr</code>) y <em>context managers</em> (<code>with</code>)
       <td align="center">Python</td>
     </tr>
     <tr>
