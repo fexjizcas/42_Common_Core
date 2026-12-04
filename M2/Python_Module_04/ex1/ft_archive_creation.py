@@ -37,9 +37,12 @@ if __name__ == "__main__":
             name = input("Enter new file name (or empty):")
             if name != "":
                 print(f"Saving data to '{name}'")
-                new_file: typing.IO = open(name, "w")
-                new_file.write(new_content)
-                new_file.close()
-                print(f"Data saved in file '{name}'.")
+                try:
+                    new_file: typing.TextIO = open(name, "w")
+                    new_file.write(new_content)
+                    new_file.close()
+                    print(f"Data saved in file '{name}'.")
+                except OSError as e:
+                    print(f"Error saving file '{name}': {e}")
             else:
                 print("Not saving data.")
