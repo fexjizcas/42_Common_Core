@@ -76,7 +76,7 @@ El directorio está estructurado de manera modular, dividiendo los entregables p
     </tr>
     <tr>
       <td align="left"><a href="./M2/Python_Module_03"><strong>Python_Module_03</strong></a></td>
-      <td align="center">🔵 En curso</td>
+      <td align="center">🟢 Completado</td>
       <td align="left">Manipulación de listas, tuplas, conjuntos y diccionarios, generadores (<code>yield</code>) y <em>comprehensions</td>
       <td align="center">Python</td>
     </tr>
