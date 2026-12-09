@@ -56,7 +56,7 @@ El directorio está estructurado de manera modular, dividiendo los entregables p
       <td align="center">C</td>
     </tr>
     <tr>
-      <td align="center" valign="middle" rowspan="5"><kbd>M2</kbd></td>
+      <td align="center" valign="middle" rowspan="6"><kbd>M2</kbd></td>
       <td align="left"><a href="./M2/Python_Module_00"><strong>Python_Module_00</strong></a></td>
       <td align="center">🟢 Completado</td>
       <td align="left">Sintaxis básica, estructuras de control y tipos</td>
@@ -84,6 +84,12 @@ El directorio está estructurado de manera modular, dividiendo los entregables p
       <td align="left"><a href="./M2/Python_Module_04"><strong>Python_Module_04</strong></a></td>
       <td align="center">🔵 En curso</td>
       <td align="left">Lectura y escritura de archivos (<code>open()</code>), gestión de flujos estándar (<code>stdin</code>, <code>stdout</code>, <code>stderr</code>) y <em>context managers</em> (<code>with</code>)
+      <td align="center">Python</td>
+    </tr>
+    <tr>
+      <td align="left"><a href="./M2/Python_Module_05"><strong>Python_Module_05</strong></a></td>
+      <td align="center">🔵 En curso</td>
+      <td align="left">Entornos virtuales (<code>venv</code>), gestión de dependencias (<code>pip</code>/Poetry), variables de entorno (<code>.env</code>), paquetes (<code>__init__.py</code>) e importaciones</td>
       <td align="center">Python</td>
     </tr>
     <tr>
