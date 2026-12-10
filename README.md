@@ -87,7 +87,7 @@ El directorio está estructurado de manera modular, dividiendo los entregables p
       <td align="center">Python</td>
     </tr>
     <tr>
-      <td align="left"><a href="./M2/Python_Module_05"><strong>Python_Module_05</strong></a></td>
+      <td align="left"><a href="./M2/Python_Module_05_bis"><strong>Python_Module_05_bis</strong></a></td>
       <td align="center">🔵 En curso</td>
       <td align="left">Entornos virtuales (<code>venv</code>), gestión de dependencias (<code>pip</code>/Poetry), variables de entorno (<code>.env</code>), paquetes (<code>__init__.py</code>) e importaciones</td>
       <td align="center">Python</td>
