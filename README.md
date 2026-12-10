@@ -82,7 +82,7 @@ El directorio está estructurado de manera modular, dividiendo los entregables p
     </tr>
     <tr>
       <td align="left"><a href="./M2/Python_Module_04"><strong>Python_Module_04</strong></a></td>
-      <td align="center">🔵 En curso</td>
+      <td align="center">🟢 Completado</td>
       <td align="left">Lectura y escritura de archivos (<code>open()</code>), gestión de flujos estándar (<code>stdin</code>, <code>stdout</code>, <code>stderr</code>) y <em>context managers</em> (<code>with</code>)
       <td align="center">Python</td>
     </tr>
