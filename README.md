@@ -56,7 +56,7 @@ El directorio está estructurado de manera modular, dividiendo los entregables p
       <td align="center">C</td>
     </tr>
     <tr>
-      <td align="center" valign="middle" rowspan="6"><kbd>M2</kbd></td>
+      <td align="center" valign="middle" rowspan="8"><kbd>M2</kbd></td>
       <td align="left"><a href="./M2/Python_Module_00"><strong>Python_Module_00</strong></a></td>
       <td align="center">🟢 Completado</td>
       <td align="left">Sintaxis básica, estructuras de control y tipos</td>
@@ -91,6 +91,18 @@ El directorio está estructurado de manera modular, dividiendo los entregables p
       <td align="center">🔵 En curso</td>
       <td align="left">Entornos virtuales (<code>venv</code>), gestión de dependencias (<code>pip</code>/Poetry), variables de entorno (<code>.env</code>), paquetes (<code>__init__.py</code>) e importaciones</td>
       <td align="center">Python</td>
+    </tr>
+    <tr>
+      <td align="left"><a href="./M2/Python_Module_06"><strong>Python_Module_06</strong></a></td>
+      <td align="center">🔵 En curso</td>
+      <td align="left">Clases abstractas (<code>ABC</code>), polimorfismo, tipado estructural (<code>Protocol</code> / <em>duck typing</em>) y patrones de diseño (<em>Abstract Factory</em>, capacidades y <em>Strategy</em>)</td>
+      <td align="center">Python</td>
+    </tr>
+    <tr>
+      <td align="left"><a href="./M2/Born2beRoot"><strong>Born2beRoot</strong></a></td>
+      <td align="center">🔵 En curso</td>
+      <td align="left">Virtualización (VirtualBox), administración Linux (Debian), particiones cifradas con LVM, seguridad (SSH, UFW, AppArmor, <code>sudo</code>, contraseñas) y scripting Bash con <code>cron</code></td>
+      <td align="center">SysAdmin / Bash</td>
     </tr>
     <tr>
       <td align="center" valign="middle"><kbd>Core</kbd></td>
