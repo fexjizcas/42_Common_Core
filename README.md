@@ -93,7 +93,7 @@ El directorio está estructurado de manera modular, dividiendo los entregables p
       <td align="center">Python</td>
     </tr>
     <tr>
-      <td align="left"><a href="./M2/Python_Module_06"><strong>Python_Module_06</strong></a></td>
+      <td align="left"><a href="./M2/Python_Module_06_bis"><strong>Python_Module_06_bis</strong></a></td>
       <td align="center">🔵 En curso</td>
       <td align="left">Clases abstractas (<code>ABC</code>), polimorfismo, tipado estructural (<code>Protocol</code> / <em>duck typing</em>) y patrones de diseño (<em>Abstract Factory</em>, capacidades y <em>Strategy</em>)</td>
       <td align="center">Python</td>
