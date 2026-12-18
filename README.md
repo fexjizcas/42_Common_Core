@@ -100,7 +100,7 @@ El directorio está estructurado de manera modular, dividiendo los entregables p
     </tr>
     <tr>
       <td align="left"><a href="./M2/Born2beRoot"><strong>Born2beRoot</strong></a></td>
-      <td align="center">🔵 En curso</td>
+      <td align="center">🟢 Completado</td>
       <td align="left">Virtualización (VirtualBox), administración Linux (Debian), particiones cifradas con LVM, seguridad (SSH, UFW, AppArmor, <code>sudo</code>, contraseñas) y scripting Bash con <code>cron</code></td>
       <td align="center">SysAdmin / Bash</td>
     </tr>

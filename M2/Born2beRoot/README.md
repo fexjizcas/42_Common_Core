@@ -47,6 +47,42 @@ This setup uses **Debian** (stable, minimal CLI installation without a desktop e
   * **Core:** `openssh-server`, `ufw`, `sudo`, `apparmor`, and `cron` (running a custom shell monitoring script every 10 minutes that broadcasts system metrics via `wall`).
   * **Optional Bonus (covered in the guide):** `Lighttpd`, `MariaDB`, `PHP`, and `WordPress`.
 
+### Technical Comparisons
+
+#### Debian vs Rocky Linux
+| Aspect | Debian | Rocky Linux |
+| :--- | :--- | :--- |
+| **Ecosystem / Base** | Independent community distribution | Downstream binary-compatible RHEL rebuild |
+| **Package Manager** | `apt` / `dpkg` (`.deb`) | `dnf` / `rpm` (`.rpm`) |
+| **Default MAC System** | AppArmor | SELinux |
+| **Default Firewall Tool** | UFW (commonly used) | firewalld |
+| **Advantages** | Lightweight, huge community & docs, gentle learning curve, broad software availability | Enterprise-grade alignment with RHEL, long-term stability, native SELinux/firewalld tooling |
+| **Disadvantages** | Conservative (older) package versions in stable releases | Slightly steeper learning curve for newcomers, heavier defaults |
+
+#### AppArmor vs SELinux
+| Aspect | AppArmor | SELinux |
+| :--- | :--- | :--- |
+| **Access Control Model** | Path-based (rules apply to file paths) | Label/context-based (metadata stored on inodes) |
+| **Complexity** | Easier to read, write, and debug profiles | More granular and powerful, steeper learning curve |
+| **Default On** | Debian, Ubuntu | Rocky Linux, Fedora, RHEL |
+| **Portability / Rename Behavior** | Rules depend on file path | Security contexts persist even if files are moved |
+
+#### UFW vs firewalld
+| Aspect | UFW (Uncomplicated Firewall) | firewalld |
+| :--- | :--- | :--- |
+| **Design Focus** | Simplicity and fast host-based rule setup | Dynamic management via network zones |
+| **Backend** | Frontend for `iptables` / `nftables` | Manages `nftables` (or `iptables` on older systems) |
+| **Rule Changes** | Simple commands (`allow`/`deny`); reloads ruleset cleanly | Separates runtime vs `--permanent` configurations, supports dynamic updates without dropping connections |
+| **Default On** | Commonly installed on Debian / Ubuntu | Rocky Linux, Fedora, RHEL |
+
+#### VirtualBox vs UTM
+| Aspect | VirtualBox | UTM |
+| :--- | :--- | :--- |
+| **Platform Support** | Windows, Linux, macOS (best on x86_64) | macOS and iOS (built on QEMU) |
+| **Architecture Handling** | Primarily x86_64 virtualization (limited on Apple Silicon) | Native virtualization on Apple Silicon (ARM64) plus x86_64 emulation |
+| **Ease of Use & Tooling** | Mature UI, snapshots, easy NAT port-forwarding, widely used in 42 guides | Clean macOS-native interface, great for Apple Silicon Macs |
+| **Trade-offs** | Less ideal performance on ARM-based Macs | Smaller ecosystem of Born2beRoot walkthroughs com
+
 ## Resources
 
 ### References
